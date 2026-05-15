@@ -1,0 +1,25 @@
+Procédure dot_produit(v1 , v2 : entier)
+Début
+    ps = 0
+
+    Pour (i allant de 0 à (v1) - 1) Faire
+        ps = ps + (v1 [i] * v2[i])
+        
+    FinFaire
+Fin  
+
+//Vérification de l'orthogonalité pour n paires
+n = 2 // Exemple avec 2 paires
+vecteurs = [ [[1, 0]; [0, 1]; [2, 3]; [4, -6]] ]  // 2 paires de vecteurs
+
+Pour i = 0 à n - 1 Faire
+
+    Si dot_produit (v1, v2) == 0 Alors
+        AFFICHER "Orthogonaux"
+        Sinon
+            AFFICHER "Nom orthogonaux"
+        Finsi
+        
+    Finsi
+    
+FinFaire

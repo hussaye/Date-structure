@@ -1,0 +1,25 @@
+Fonction Nombre_Distinct(ensemble1, ensemble2 : entier) : retourne typeretour
+Début
+    somme = 0
+    Pour (chaque elem deans ensemble1) Faire
+
+        Si (elem Non dans ensemble2) Alors
+
+            somme<-somme + elem
+            
+        Finsi
+        
+    FinFaire
+
+    Pour (chaque elem dans ensemble2) Faire
+
+        Si (elem Non dans ensemble1) Alors
+
+            somme<-somme + elem
+            
+        Finsi
+        
+    FinFaire
+
+    retourne somme
+Fin
